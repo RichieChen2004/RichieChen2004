@@ -1,5 +1,5 @@
 <h1 align="center">Hey! I'm Richie</h1>
-<h3 align="center">Software Engineer Intern @ Google</h3>
+<h3 align="center">Software Engineer @ Google</h3>
 
 - 📫 How to reach me: **|My Lowercase Username| |AT| gmail |DOT| com**
 
